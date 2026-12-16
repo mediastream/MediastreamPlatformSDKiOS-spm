@@ -58,8 +58,8 @@ let package = Package(
     // hand is how a checksum mismatch reaches a consumer.
     .binaryTarget(
       name: "MediastreamPlatformSDKiOS",
-      url: "https://s3.amazonaws.com/mediastream-platform-sdk-ios/sdk/6.20.0/MediastreamPlatformSDKiOSxC.zip",
-      checksum: "41ef225923d608459f00275a727daebeb8cd440b1f71f45692b7d98eacbc737c"
+      url: "https://s3.amazonaws.com/mediastream-platform-sdk-ios/sdk/dev/6.21.0-dev.91/MediastreamPlatformSDKiOSxC.zip",
+      checksum: "0ecebfece078d6c0c4faf22b7ead97a830669b5a798833b79f3fe566f353b737"
     ),
     .target(
       name: "MediastreamSDKDependencies",
